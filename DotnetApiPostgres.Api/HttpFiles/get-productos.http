@@ -1,0 +1,2 @@
+# Get Productos
+GET https://localhost:7294/api/productos HTTP/1.1

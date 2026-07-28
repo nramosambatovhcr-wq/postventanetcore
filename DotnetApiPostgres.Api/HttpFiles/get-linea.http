@@ -1,0 +1,2 @@
+# Get Lineas
+GET https://localhost:7294/api/lineas HTTP/1.1

@@ -1,0 +1,2 @@
+﻿# Get Categoria
+GET https://localhost:7294/api/categoria HTTP/1.1

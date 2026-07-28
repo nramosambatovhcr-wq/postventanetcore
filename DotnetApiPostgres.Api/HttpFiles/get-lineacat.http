@@ -1,0 +1,2 @@
+# Get LineaCategoria
+GET https://localhost:7294/api/lineacat HTTP/1.1

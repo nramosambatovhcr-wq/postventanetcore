@@ -1,0 +1,2 @@
+# Get Vehiculos
+GET https://localhost:7294/api/vehiculos HTTP/1.1
